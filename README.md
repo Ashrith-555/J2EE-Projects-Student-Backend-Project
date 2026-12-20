@@ -1,7 +1,7 @@
 # Student Management System
 
 ## About the Project
-Student Management System is a Java-based application developed to manage student information using JDBC and MySQL. It allows users to perform basic student management operations and interact with the database.
+Student Management System is a Java-Console-Based application developed to manage student information using JDBC and MySQL. It allows users to perform basic student management operations and interact with the database.
 
 ## Technologies Used
 - Java
